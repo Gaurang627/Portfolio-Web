@@ -1,0 +1,369 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    scrollbar-width: 19px;
+    scrollbar-color: rgb(169, 104, 230) rgb(0, 0, 26);
+}
+
+::-webkit-scrollbar{
+    width: 49px;
+}
+
+::-webkit-scrollbar-track{
+    background: rgb(0, 0, 26);
+}
+
+::-webkit-scrollbar-thumb{
+    background: linear-gradient(135deg, rgb(169, 104, 230), rgb(86, 57, 180));
+    border-radius: 50px;
+}
+
+
+header {
+    display: flex;
+
+    width: 100%;
+    border-radius: 50px;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+    padding: 0 30px;
+    background-color: rgba(255, 255, 255, .08);
+    box-shadow: 0 0 30px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 30px
+           rgba(168 , 85 , 247 , .6);
+}
+
+.brand-nav,
+.links-nav {
+    display: flex;
+    align-items: center;
+}
+
+.links-nav {
+    border-radius: 50px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover{
+    transform: scaleX(1);
+    background: linear-gradient(
+        90deg , #22d3ee, #a855f7
+    );
+    font-size : 1.01rem;
+}
+
+#element{
+    color: rgb(169, 104, 230);
+}
+
+.right{
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 17px;
+    white-space: nowrap;
+}
+
+.left{
+    font-size: 1.8rem;
+    white-space: nowrap;
+    background: linear-gradient(135deg, rgb(205, 180, 255), rgb(112, 76, 230));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+body{
+    background-color: rgb(0, 0, 26);
+    color:white;
+}
+
+.firstSection{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin : 145px , 0;
+}
+
+.firstSection > div{
+    width: 30%;
+    margin : 45px , 0;
+}
+.purple{
+    color: rgb(169, 104, 230);
+}
+.leftSection{
+
+    font-size: 2rem;
+    padding : 15px 0;
+}
+
+.leftSection .btn{
+    padding : 10px;
+    background: linear-gradient(135deg, rgb(169, 104, 230), rgb(86, 57, 180));
+    color: white;
+    border: 2px solid rgb(138, 112, 220);
+    border-radius: 6px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.leftSection .btn:hover{
+    border-color: rgb(198, 174, 255);
+    box-shadow:
+        0 0 8px rgb(198, 174, 255),
+        0 0 22px rgba(168, 85, 247, 0.85),
+        0 0 45px rgba(99, 102, 241, 0.65);
+    transform: translateY(-5px);
+}
+.leftSection .buttons{
+    padding : 50px 0;
+}
+.rightSection img{
+    width: 80%;
+    margin: 50px 0;
+}
+main hr{
+    border: 0;
+    background-color: #9c97f1;
+    height: 1.2px;
+    margin: 150px 84px 40px;
+
+}
+
+.secondSection{
+    max-width: 80vw;
+    margin: 80px  90px;
+    height: auto;
+}
+
+.secondSection h1{
+    display: inline-block;
+    margin-top: 0.65rem;
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    background: linear-gradient(135deg, rgb(205, 180, 255), rgb(112, 76, 230));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.secondSection > .text-gray{
+    display: inline-block;
+    color: rgba(220, 205, 255, 0.78);
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+.secondSection .box{
+    width: 100%;
+    margin: 56px 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 2rem;
+}
+
+.secondSection .vertical{
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    padding: 2.5rem 1.5rem;
+    box-sizing: border-box;
+    text-align: center;
+    background: linear-gradient(145deg, rgb(47, 54, 126), rgb(100, 70, 170), rgb(30, 28, 78));
+    border: 2px solid rgb(138, 112, 220);
+    border-radius: 3rem;
+    box-shadow: 0 0 18px rgba(138, 112, 220, 0.55);
+    transition: 0.3s ease;
+}
+
+.secondSection .vertical:hover{
+    border-color: rgb(198, 174, 255);
+    box-shadow:
+        0 0 8px rgb(198, 174, 255),
+        0 0 22px rgba(168, 85, 247, 0.85),
+        0 0 45px rgba(99, 102, 241, 0.65);
+    transform: translateY(-8px);
+}
+
+.image-top{
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+    border-radius: 16px;
+
+}
+
+.vertical-title{
+    width: 100%;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.vertical-desc{
+    color: rgba(255, 255, 255, 0.78);
+    width: 100%;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+footer{
+    background-color: rgb(6, 7, 49);
+    
+}
+
+.footer{
+    display: flex;
+    padding: 23px 112px;
+    justify-content: space-evenly;
+}
+
+.footer ul{
+    list-style: none;
+}
+
+.footer > div{
+    width: 182px;
+}
+
+.text-center{
+    padding : 15px;
+}
+
+footer .footer-rights{
+    text-align: center;
+    color: gray;
+    padding: 12px 0;
+
+}
+
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+    
+}
+
+.about-img img{
+    width: 32vw;
+    transition: 0.4s ease-in-out;
+}
+
+.about-content .btn{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, rgb(169, 104, 230), rgb(86, 57, 180));
+    color: white;
+    border: 2px solid white;
+    border-radius: 50px;
+    text-decoration: none;
+}
+
+.about-content p{
+    font-size: 1-8rem;
+}
+
+.about-content h2{
+    margin-bottom: 1rem;
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    background: linear-gradient(135deg, rgb(205, 180, 255), rgb(112, 76, 230));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.about-content h2 span{
+    color: inherit;
+}
+
+.about-content .btn{
+    margin:3rem 0;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color : linear-gradient(135deg, rgb(169, 104, 230), rgb(86, 57, 180)) ;
+}
+.projects-box{
+    display:grid;
+    grid-template-columns: repeat(auto-fit , minmax(350px,1fr));
+    place-items: center;
+    gap:3rem;
+    row-gap: 5rem;
+
+}
+
+.projects-cards h3{
+    font-size: 2rem;
+}
+.projects-box img{
+    width: 345px;
+    border-radius: 20px;
+
+}
+
+.projects-cards{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(145deg, rgb(47, 54, 126), rgb(100, 70, 170), rgb(30, 28, 78));
+    border : 2px solid rgb(138, 112, 220);
+    border-radius: 3rem;
+    gap :2rem;
+    padding: 5rem 2rem;
+    overflow: hidden;
+    cursor : pointer;
+    box-shadow: 0 0 18px rgba(138, 112, 220, 0.55);
+    transition: 0.3s ease;
+}
+
+.projects-cards:hover{
+    border-color: rgb(198, 174, 255);
+    box-shadow:
+        0 0 8px rgb(198, 174, 255),
+        0 0 22px rgba(168, 85, 247, 0.85),
+        0 0 45px rgba(99, 102, 241, 0.65);
+    transform: translateY(-8px);
+}
+
+.projects-cards p{
+    font-size: 1.3rem;
+}
+
+.projects-cards .btn{
+    border: 2px solid rgb(138, 112, 220);
+    padding : 5px;
+    border-radius: 40px;
+    background: linear-gradient(145deg, #1e3a8a, #6366f1, #a855f7);
+}
+
+.projects h2{
+    align-items: center;
+    justify-content: center;
+    height: 33px;
+    padding-bottom: 35px;
+    padding-left: 50%;
+    font-size: 2rem;
+    background: linear-gradient(135deg, #9243c7, #c4b5fd);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}

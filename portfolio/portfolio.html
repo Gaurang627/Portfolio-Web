@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+    <header>
+        <nav class="brand-nav" aria-label="Portfolio">
+            <div class="left">Rider's Portfolio</div>
+        </nav>
+        <nav class="links-nav" aria-label="Main navigation">
+            <ul class="right">
+                <li><a href="/">Home</a></li>
+                <li><a href="/">Projects</a></li>
+                <li><a href="/">Services</a></li>
+                <li><a href="/">About</a></li>
+                <li><a href="/">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class = "firstSection">
+            <div class ="leftSection">
+                <div>Hi, My name is <span class ="purple">Rider</span></div>
+                <div>I am a Passionate</div>
+                
+                <span id="element"></span>
+                <div class ="buttons">
+                    <button class ="btn">Download Resume</button>
+                    <button class ="btn">Visit Github</button>
+
+                </div>
+            </div>
+            <div class ="rightSection">
+                <img src="funny dev.png">
+            </div>
+
+        </section>
+
+        <hr>
+
+        <section class ="about" id ="about">
+            <div class ="about-img">
+                <img src="about img.png" alt="">
+            </div>
+
+            <div class ="about-content">
+                <h2>About <span>Me</span></h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quo, doloremque quod. Repellat veritatis et numquam voluptas ullam, eius , adipisci dolorem dolor natus?</p>
+                <a href="#" class ="btn">Read More</a>
+            </div>
+
+        </section>
+
+        <hr>
+
+
+        <section class = "secondSection">
+            <span class ="text-gray">What I have done so far</span>
+            <h1>Work Experience </h1>
+
+            <div class ="box">
+                <div class ="vertical">
+                    <img class="image-top" src="html img.avif" alt="">
+                    <div class ="vertical-title">
+                        HTML developer (2023-2024)
+                    </div>
+                    <div class ="vertical-desc">
+                         Worked as an HTML developer, building structured web pages with semantic markup, accessible content, organized layouts, and responsive foundations for engaging, easy-to-maintain websites.
+                    </div>
+
+                </div>
+                <div class ="vertical">
+                    <img class="image-top" src="C++ image.jpg" alt="">
+                    <div class ="vertical-title">
+                        C++  Programmer (2024-2025)
+                    </div>
+                    <div class ="vertical-desc">
+                        Worked as a C++ programmer, developing efficient applications, implementing algorithms, debugging code, and using object-oriented principles to create reliable, maintainable software solutions.
+                    </div>
+                    
+                </div>
+                <div class ="vertical">
+                     <img class="image-top" src="java img.png" alt="">
+                    <div class ="vertical-title">
+                        JavaScript Developer (2025-2026)
+                    </div>
+                    <div class ="vertical-desc">
+                          Worked as a JavaScript developer, creating interactive website features, handling user events, improving functionality, debugging issues, and building responsive experiences across modern browsers.
+                    </div>
+                </div>
+                <div class ="vertical">
+                     <img class="image-top" src="node img.png" alt="">
+                    <div class ="vertical-title">
+                        Node js Developer (2025-2026)
+                    </div>
+                    <div class ="vertical-desc">
+                        Worked as a Node.js developer, building server-side applications, creating APIs, managing data, handling requests, and improving backend performance for reliable web experiences.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section class ="projects" id ="projects">
+            <h2 class ="heading">Projects</h2>
+
+            <div class="projects-box">
+                <div class="projects-cards">
+                    <img src="netflix img.png" alt="">
+                    <h3>Netflix Clone</h3>
+                    <p>I created a Netflix-inspired streaming website featuring responsive layouts, movie displays, intuitive navigation, and polished visuals for an engaging browsing experience across devices.
+                    
+                    </p>
+                    <div class ="btn">Review Project</div>
+                </div>
+                <div class="projects-cards">
+                    <img src="web project img.avif" alt="">
+                    <h3>Web Project</h3>
+                    <p>I create responsive, interactive web projects with clean designs, intuitive navigation, accessible features, and reliable performance across devices, browsers, and screen sizes.
+                    
+                    </p>
+                    <div class ="btn">Review Project</div>
+                 </div>
+                 <div class="projects-cards">
+                    <img src="C++ project.jpg" alt="">
+                    <h3>C++ Program</h3>
+                    <p>I build C++ programs using clear logic, efficient algorithms, reusable functions, and careful debugging to solve problems and create reliable, maintainable software.
+                    
+                    </p>
+                    <div class ="btn">Review Project</div>
+                </div>
+                
+                </div>
+
+        </section>
+
+        <hr>
+
+    </main>
+
+
+    <footer>
+        <div class ="footer">
+            <div class ="footer-first">
+                <h3>Rider's Developer Portfolio</h3>
+            </div>
+            <div class ="footer-second">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Services</li>
+                    <li>Contact</li>
+                    
+                </ul>
+            </div>
+            <div class ="footer-third">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Services</li>
+                    <li>Contact</li>
+                    
+                </ul>
+            </div>
+            <div class ="footer-forth">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Services</li>
+                    <li>Contact</li>
+                    
+                </ul>
+            </div>
+        </div>
+        <div class ="footer-rights">
+           Copyright &#169; ridersportfolio.com | All rights reserved
+        </div>
+    </footer>
+    
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+
+    <script>
+    var typed = new Typed('#element', {
+      strings: ['Web Developer', 'Programmer' , 'Data Scientist'],
+      typeSpeed: 50,
+    });
+  </script>
+    
+</body>
+</html>
